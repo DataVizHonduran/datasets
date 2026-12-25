@@ -1,0 +1,47 @@
+calendar_quarter,period_end,fiscal_quarter,wsj_digital_only_k,wsj_total_k,barrons_group_digital_only_k,barrons_group_total_k,dow_jones_total_digital_only_k,dow_jones_total_k,news_corp_au_closing_digital_total_k,news_corp_au_closing_digital_news_k,times_sunday_times_uk_closing_digital_k,source_filing,notes
+2015-Q2,2015-06-30,Q4 FY15,753,,,,,,,225.6,172.0,8-K (2016-08-08),Prior-year comps in Q4 FY16 8-K; AU news mastheads only; UK excl. TLS
+2015-Q3,2015-09-30,Q1 FY16,819,,,,,,,246.4,169.0,8-K (2016-11-07),Prior-year comps in Q1 FY17 8-K
+2015-Q4,2015-12-31,Q2 FY16,828,,,,,,,255.8,172.0,8-K (2017-02-09),Prior-year comps in Q2 FY17 8-K; AU adjusted for divested mastheads
+2016-Q1,2016-03-31,Q3 FY16,893,,,,,,,261.5,174.0,8-K (2017-05-09),Prior-year comps in Q3 FY17 8-K
+2016-Q2,2016-06-30,Q4 FY16,948,2035,,,,,,271.0,182.5,10-K (2016-08-12) & 8-K (2017-08-10),WSJ total from FY16 10-K; AU restated from 272.7k to 271.0k in Q4 FY17 8-K
+2016-Q3,2016-09-30,Q1 FY17,967,,,,,,,283.1,181.0,8-K (2016-11-07 & 2017-11-09),AU restated from 283.8k to 283.1k in Q1 FY18 8-K
+2016-Q4,2016-12-31,Q2 FY17,1080,,,,,,,309.2,184.0,8-K (2017-02-09),WSJ crossed 1M average daily digital-only subscriptions
+2017-Q1,2017-03-31,Q3 FY17,1198,,,,,,,333.4,185.0,8-K (2017-05-09),AU includes ARM acquisition starting Q3 FY17
+2017-Q2,2017-06-30,Q4 FY17,1270,2277,152,444,,,,363.6,201.0,10-K (2017-08-14) & 8-K (2017-08-10),Barron's standalone (pre-Barron's Group expansion); UK crossed 200k digital
+2017-Q3,2017-09-30,Q1 FY18,1318,,,,,,,375.4,212.0,8-K (2017-11-09),Quarterly 8-K earnings release
+2017-Q4,2017-12-31,Q2 FY18,1389,,,,,,,389.6,220.0,8-K (2018-02-08),Quarterly 8-K earnings release
+2018-Q1,2018-03-31,Q3 FY18,1490,,,,,,,409.0,230.0,8-K (2018-05-10),AU crossed 400k closing digital subscribers
+2018-Q2,2018-06-30,Q4 FY18,1590,2475,202,500,1825,3015,,415.6,256.0,10-K (2020-08-11) & 8-K (2018-08-09),DJ Total Consumer backfilled in FY20 10-K
+2018-Q3,2018-09-30,Q1 FY19,1584,,,,,,,442.4,263.0,8-K (2018-11-07),Quarterly 8-K earnings release
+2018-Q4,2018-12-31,Q2 FY19,1709,,,,,,,460.3,269.0,8-K (2019-02-07),Quarterly 8-K earnings release
+2019-Q1,2019-03-31,Q3 FY19,1775,,,,,,,493.2,286.0,8-K (2019-05-09),Quarterly 8-K earnings release
+2019-Q2,2019-06-30,Q4 FY19,1818,2617,299,579,2189,3274,,517.3,304.0,10-K (2020-08-11) & 8-K (2019-08-08),AU crossed 500k; UK crossed 300k closing digital subscribers
+2019-Q3,2019-09-30,Q1 FY20,1854,2618,321,587,2259,3296,,542.4,312.0,10-Q (2020-11-06) & 8-K (2019-11-07),First quarter with full Dow Jones 10-Q comparative table
+2019-Q4,2019-12-31,Q2 FY20,1929,2701,355,615,2371,3409,,566.6,320.0,10-Q (2021-02-05) & 8-K (2020-02-06),Full Dow Jones table + 8-K AU/UK
+2020-Q1,2020-03-31,Q3 FY20,2041,2805,413,667,2559,3581,,613.3,345.0,10-Q (2021-05-07) & 8-K (2020-05-07),WSJ crossed 2M digital-only; COVID-19 surge across all mastheads
+2020-Q2,2020-06-30,Q4 FY20,2244,2998,556,780,2800,3778,,647.6,336.0,10-K (2021-08-10) & 8-K (2020-08-06),Barron's recast to Barron's Group (incl. MarketWatch/FN/Mansion Global; was 451k/672k)
+2020-Q3,2020-09-30,Q1 FY21,2354,3104,560,773,2914,3877,727.0,685.0,342.0,10-Q (2021-11-05) & 8-K (2021-11-04),AU Total backfilled (727k total / 685k news); UK restated incl. TLS (342k vs 337k)
+2020-Q4,2020-12-31,Q2 FY21,2462,3224,599,809,3061,4033,779.0,738.0,340.0,10-Q (2022-02-04) & 8-K (2022-02-03),DJ Total Consumer crossed 4M; AU & UK comps updated to include non-news/TLS
+2021-Q1,2021-03-31,Q3 FY21,2625,3382,674,887,3299,4269,807.0,760.0,360.0,10-Q (2022-05-06) & 8-K (2022-05-05),Barron's Group restated in FY22 10-Q (was 535k/745k standalone)
+2021-Q2,2021-06-30,Q4 FY21,2722,3456,700,920,3522,4502,859.0,810.0,374.0,10-K (2022-08-12) & 8-K (2022-08-08),DJ acquired IBD (Investor's Business Daily) in May 2021
+2021-Q3,2021-09-30,Q1 FY22,2803,3509,723,935,3626,4572,897.0,850.0,380.0,10-Q (2021-11-05) & 8-K (2021-11-04),First quarter reporting AU total + news mastheads & UK incl. TLS
+2021-Q4,2021-12-31,Q2 FY22,2918,3618,757,963,3774,4707,909.0,861.0,399.0,10-Q (2022-02-04) & 8-K (2022-02-03),AU crossed 900k total closing digital subscribers
+2022-Q1,2022-03-31,Q3 FY22,3036,3718,810,1008,3941,4848,946.0,876.0,421.0,10-Q (2022-05-06) & 8-K (2022-05-05),WSJ crossed 3M digital-only; Barron's Group crossed 1M total
+2022-Q2,2022-06-30,Q4 FY22,3095,3749,848,1038,4029,4898,964.0,882.0,508.0,10-K (2022-08-12) & 8-K (2023-08-10),UK restated from 445k to 508k in Q4 FY23 8-K (definition update)
+2022-Q3,2022-09-30,Q1 FY23,3157,3778,862,1040,4099,4922,1012.0,929.0,532.0,10-Q (2022-11-09) & 8-K (2023-11-09),AU crossed 1M total digital; UK restated from 468k to 532k in Q1 FY24 8-K
+2022-Q4,2022-12-31,Q2 FY23,3167,3780,894,1062,4139,4943,1011.0,924.0,550.0,10-Q (2023-02-10) & 8-K (2024-02-07),UK restated from 489k to 550k in Q2 FY24 8-K
+2023-Q1,2023-03-31,Q3 FY23,3299,3888,969,1128,4347,5117,1043.0,937.0,554.0,10-Q (2023-05-12) & 8-K (2024-05-08),DJ Total Consumer crossed 5M; UK restated from 494k to 554k in Q3 FY24 8-K
+2023-Q2,2023-06-30,Q4 FY23,3406,3966,1018,1168,4510,5242,1059.0,943.0,565.0,10-K (2023-08-15) & 8-K (2023-08-10),Barron's Group crossed 1M digital-only subscriptions
+2023-Q3,2023-09-30,Q1 FY24,3457,3991,1055,1197,4611,5308,1049.0,937.0,572.0,10-Q (2023-11-09) & 8-K (2023-11-09),Quarterly 10-Q + 8-K
+2023-Q4,2023-12-31,Q2 FY24,3528,4052,1104,1242,4746,5427,1051.0,940.0,575.0,10-Q (2024-02-08) & 8-K (2024-02-07),WSJ crossed 4M total subscriptions
+2024-Q1,2024-03-31,Q3 FY24,3715,4217,1221,1355,5068,5723,1113.0,966.0,582.0,10-Q (2024-05-09) & 8-K (2024-05-08),DJ Total Consumer crossed 5M digital-only; AU crossed 1.1M total
+2024-Q2,2024-06-30,Q4 FY24,3788,4256,1290,1419,5226,5842,1117.0,968.0,594.0,10-K (2024-08-13) & 8-K (2024-08-08),Annual 10-K + Q4 8-K
+2024-Q3,2024-09-30,Q1 FY25,3811,4255,1325,1446,5325,5908,1127.0,979.0,600.0,10-Q (2024-11-08) & 8-K (2024-11-07),The Times & Sunday Times crossed 600k closing digital subscribers
+2024-Q4,2024-12-31,Q2 FY25,3787,4225,1341,1458,5352,5924,1126.0,979.0,616.0,10-Q (2025-02-06) & 8-K (2025-02-05),Quarterly 10-Q + 8-K
+2025-Q1,2025-03-31,Q3 FY25,3913,4339,1368,1485,5543,6103,1148.0,981.0,629.0,10-Q (2025-05-09) & 8-K (2025-05-08),DJ Total Consumer crossed 6M total subscriptions
+2025-Q2,2025-06-30,Q4 FY25,4126,4538,1319,1432,5719,6261,1166.0,993.0,640.0,10-K (2025-08-06) & 8-K (2025-08-05),WSJ crossed 4M digital-only subscriptions
+2025-Q3,2025-09-30,Q1 FY26,4217,4610,1366,1471,5878,6392,1162.0,993.0,640.0,10-Q (2025-11-07) & 8-K (2025-11-06),Quarterly 10-Q + 8-K
+2025-Q4,2025-12-31,Q2 FY26,4289,4677,1416,1510,6011,6508,1168.0,999.0,659.0,10-Q (2026-02-06) & 8-K (2026-02-05),DJ Total Consumer crossed 6M digital-only subscriptions
+2026-Q1,2026-03-31,Q3 FY26,4332,4707,1438,1530,6064,6546,1171.0,992.0,676.0,10-Q (2026-05-08) & 8-K (2026-05-07),Quarterly 10-Q + 8-K
+2026-Q2,2026-06-30,Q4 FY26,4465,4827,1512,1602,6258,6725,1162.0,981.0,681.0,10-K (2026-08-07) & 8-K (2026-08-05),Total Consumer renamed Total News Products in FY26 10-K
+2026-Q3,2026-09-30,Q1 FY27,4663,5008,1536,1622,6477,6922,1163.0,1006.0,686.0,10-Q (2026-11-05) & 8-K (2026-11-04),Latest quarter: WSJ crossed 5M total subs; AU news mastheads crossed 1M

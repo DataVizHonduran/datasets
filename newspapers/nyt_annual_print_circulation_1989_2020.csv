@@ -1,0 +1,33 @@
+year,avg_weekday_circulation_k,avg_sunday_circulation_k,basis,source_filing
+1989,1091.9,1644.1,Paid print (ABC),1993 10-K
+1990,1128.3,1695.9,Paid print (ABC),1994 10-K
+1991,1160.0,1730.0,Paid print (ABC),1994 10-K
+1992,1166.9,1753.9,Paid print (ABC),1995 10-K (audited)
+1993,1183.1,1783.9,Paid print (ABC),1995 10-K
+1994,1148.8,1742.2,Paid print (ABC),1996 10-K
+1995,1124.3,1720.3,Paid print (ABC),1997 10-K405
+1996,1111.8,1701.8,Paid print (ABC),1997 10-K405
+1997,1090.9,1651.4,Paid print (ABC),1998 10-K
+1998,1088.1,1638.9,Paid print (ABC),1999 10-K
+1999,1109.7,1671.2,Paid print (ABC),2000 10-K405
+2000,1122.4,1686.7,Paid print (ABC),2001 10-K405
+2001,1143.7,1659.9,Paid print (ABC),2002 10-K (recast)
+2002,1131.4,1682.1,Paid print (ABC),2003 10-K
+2003,1132.0,1682.1,Paid print (ABC),2004 10-K
+2004,1124.7,1669.7,Paid print (ABC),2005 10-K
+2005,1135.8,1684.7,Paid print (ABC),2006 10-K
+2006,1103.6,1637.7,Paid print (ABC),2007 10-K
+2007,1066.6,1529.7,Paid print (ABC),2008 10-K
+2008,1033.8,1451.3,Paid print (ABC),2009 10-K
+2009,959.2,1405.2,Paid print (ABC),2010 10-K
+2010,906.1,1356.8,Paid print (ABC),2010 10-K
+2011,1317.1,1781.1,Print + Digital paid & verified (ABC),2011 10-K
+2012,1670.5,2138.5,Print + Digital paid & verified (AAM),2012 10-K
+2013,1926.8,2409.0,Print + Digital paid & verified (AAM),2013 10-K
+2014,648.9,1185.4,Print paid + qualified (AAM),2014 10-K
+2015,603.7,1127.2,Print paid + qualified (AAM),2015 10-K
+2016,571.5,1085.7,Print paid + qualified (AAM),2016 10-K
+2017,540.0,1066.0,Print paid + qualified (AAM),2017 10-K
+2018,487.0,992.0,Print paid + qualified (AAM),2018 10-K
+2019,443.0,918.0,Print paid + qualified (AAM),2019 10-K
+2020,374.0,854.0,Print paid + qualified (AAM),2020 10-K
