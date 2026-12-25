@@ -1,0 +1,64 @@
+quarter,period_end,reporting_era,digital_news_subscriptions_k,digital_other_subscriptions_k,digital_only_subscriptions_k,print_subscriptions_k,total_subscriptions_k,digital_only_subscribers_k,bundle_multiproduct_subscribers_k,news_only_subscribers_k,other_single_product_subscribers_k,print_subscribers_k,total_subscribers_k,digital_only_arpu_usd,source_filing,notes
+2011-Q1,2011-03-27,Early Digital Paywall,,,,,,,,,,,,,10-Q (2011-05-05),"Paywall launched globally Mar 28, 2011 (1 day after Q1 end); surpassed 100k paid digital subscribers by Apr 21, 2011"
+2011-Q2,2011-06-26,Early Digital Paywall,281,,,,,,,,,,,,10-Q (2011-08-04),224k digital packages + 57k e-readers/replica editions (The Times)
+2011-Q3,2011-09-25,Early Digital Paywall,324,,,,,,,,,,,,10-Q (2011-11-03),"Digital packages, e-readers & replica editions (The Times)"
+2011-Q4,2011-12-25,Early Digital Paywall,390,,,,,,,,,,,,10-K (2012-02-23),The Times & IHT digital packages/e-readers/replica (excl. 16k BostonGlobe.com)
+2012-Q1,2012-03-25,Early Digital Paywall,454,,,,,,,,,,,,10-Q (2012-05-03),"As of Mar 18, 2012 (1-yr paywall anniversary); The Times & IHT (excl. 18k BostonGlobe.com)"
+2012-Q2,2012-06-24,Early Digital Paywall,509,,,,,,,,,,,,10-Q (2012-08-03),The Times & IHT (excl. 23k BostonGlobe.com)
+2012-Q3,2012-09-23,Early Digital Paywall,566,,,,,,,,,,,,10-Q (2012-11-02),The Times & IHT (excl. 26k BostonGlobe.com)
+2012-Q4,2012-12-30,Early Digital Paywall,640,,,,,,,,,,,,10-K (2013-02-28),The Times & IHT (excl. 28k BostonGlobe.com)
+2013-Q1,2013-03-31,Early Digital Paywall,676,,,,,,,,,,,,10-Q (2013-05-09),The Times & IHT (excl. 32k BostonGlobe.com)
+2013-Q2,2013-06-30,Early Digital Paywall,699,,,,,,,,,,,,10-Q (2013-08-08),The Times & IHT (excl. 39k BostonGlobe.com; Globe sold Oct 2013)
+2013-Q3,2013-09-29,Early Digital Paywall,727,,,,,,,,,,,,10-Q (2013-11-07),The Times & IHT
+2013-Q4,2013-12-29,Early Digital Paywall,760,,,,,,,,,,,,10-K (2014-02-26),The Times & International NYT
+2014-Q1,2014-03-30,Early Digital Paywall,799,,,,,,,,,,,,10-Q (2014-05-06),"Digital-only packages, e-readers & replica"
+2014-Q2,2014-06-29,Early Digital Paywall,831,,,,,,,,,,,,10-Q (2014-08-05),"Includes launch of NYT Now, Times Premier & NYT Opinion"
+2014-Q3,2014-09-28,Early Digital Paywall,875,,,,,,,,,,,,10-Q (2014-11-05),Digital-only subscription packages
+2014-Q4,2014-12-28,Early Digital Paywall,910,141,1051,,,,,,,,,,10-K (2017-02-22),910k news; 141k Crossword added in 2016 10-K comparative table
+2015-Q1,2015-03-29,Subscriptions Era,957,142,1099,,,,,,,,,,10-Q (2016-07-29),Restated in 2016 to include Crossword subscriptions
+2015-Q2,2015-06-28,Subscriptions Era,990,145,1135,,,,,,,,,,10-Q (2016-07-29),Restated in 2016 to include Crossword subscriptions
+2015-Q3,2015-09-27,Subscriptions Era,1041,159,1200,,,,,,,,,,10-Q (2016-07-29),"Crossed 1M paid digital-only news subscribers on Jul 30, 2015"
+2015-Q4,2015-12-27,Subscriptions Era,1094,176,1270,,,,,,,,,,10-K (2017-02-22),Restated in 2016 to include Crossword subscriptions
+2016-Q1,2016-03-27,Subscriptions Era,1161,196,1357,,,,,,,,,,10-Q (2017-05-03),First quarter including Crossword in primary digital-only total
+2016-Q2,2016-06-26,Subscriptions Era,1216,212,1428,,,,,,,,,,10-Q (2017-08-01),"Recast from 1,424k (1,212k news) in Q2 2017 10-Q"
+2016-Q3,2016-09-25,Subscriptions Era,1338,225,1563,,,,,,,,,,10-Q (2017-11-01),"Recast from 1,557k (1,332k news) in Q3 2017 10-Q"
+2016-Q4,2016-12-25,Subscriptions Era,1618,247,1865,,,,,,,,,,10-K (2018-02-27),"Post-2016 election surge; recast from 1,853k in 2017 10-K"
+2017-Q1,2017-03-26,Subscriptions Era,1934,283,2217,,,,,,,,,,10-Q (2018-05-04),"Recast from 2,201k (1,916k news) in Q1 2018 10-Q"
+2017-Q2,2017-06-25,Subscriptions Era,2027,306,2333,,,,,,,,,,10-Q (2018-08-08),Renamed circulation revenues to subscription revenues
+2017-Q3,2017-09-24,Subscriptions Era,2132,355,2487,,,,,,,,,,10-Q (2018-11-02),Other product subscriptions expanded to include Cooking
+2017-Q4,2017-12-31,Subscriptions Era,2231,413,2644,,,,,,,,,,10-K (2019-02-26),53-week fiscal year; ~3.6M total print+digital noted in 10-K prose
+2018-Q1,2018-04-01,Subscriptions Era,2330,453,2783,,,,,,,,,,10-Q (2019-05-08),Digital-only subscriptions (News + Crossword/Cooking)
+2018-Q2,2018-07-01,Subscriptions Era,2398,494,2892,,,,,,,,,,10-Q (2019-08-07),Digital-only subscriptions (News + Crossword/Cooking)
+2018-Q3,2018-09-30,Subscriptions Era,2541,554,3095,,,,,,,,,,10-Q (2019-11-06),Digital-only subscriptions (News + Crossword/Cooking)
+2018-Q4,2018-12-30,Subscriptions Era,2713,647,3360,924,4284,,,,,,,,10-K (2020-02-27),First period with Print subscriptions table disclosed in 2019 10-K
+2019-Q1,2019-03-31,Subscriptions Era,2857,726,3583,904,4487,,,,,,,,10-Q (2020-05-07),Print subscriptions added in Q1 2020 comparative table
+2019-Q2,2019-06-30,Subscriptions Era,2988,792,3780,878,4658,,,,,,,,10-Q (2020-08-06),Print subscriptions added in Q2 2020 comparative table
+2019-Q3,2019-09-29,Subscriptions Era,3197,856,4053,865,4918,,,,,,,,10-Q (2020-11-05),Print subscriptions added in Q3 2020 comparative table
+2019-Q4,2019-12-29,Subscriptions Era,3429,966,4395,856,5251,,,,,,,,10-K (2021-02-25),First year adding >1M net digital subscriptions
+2020-Q1,2020-03-29,Subscriptions Era,3897,1104,5001,840,5841,,,,,,,,10-Q (2021-05-05),COVID-19 surge; acquired Audm (~20k subs added to Other)
+2020-Q2,2020-06-28,Subscriptions Era,4390,1280,5670,840,6510,,,,,,,,10-Q (2021-08-04),COVID-19 surge (+669k net digital-only subs)
+2020-Q3,2020-09-27,Subscriptions Era,4665,1398,6063,831,6894,,,,,,,,10-Q (2021-11-03),Crossword renamed to Games
+2020-Q4,2020-12-27,Subscriptions Era,5132,1600,6732,833,7565,,,,,,,,10-K (2022-02-23),"Recast from 6,690k (5,090k news) in 2021 10-K for group rate update"
+2021-Q1,2021-03-28,Overlap (Subs + Subscribers),5257,1734,7033,825,7858,6083,,,,837,6920,9.18,10-Q (2022-08-03),"Total digital subs recast from 6,991k to 7,033k; unique subscribers recast in Q2 2022 10-Q"
+2021-Q2,2021-06-27,Overlap (Subs + Subscribers),5334,1799,7175,803,7978,6190,,,,815,7005,9.55,10-Q (2022-08-03),"Total digital subs recast from 7,133k to 7,175k; unique subscribers recast in Q2 2022 10-Q"
+2021-Q3,2021-09-26,Overlap (Subs + Subscribers),5654,1934,7630,795,8425,6546,1491,,,806,7352,9.64,10-Q (2022-11-02),"Wirecutter subscription launched; digital subs recast from 7,588k to 7,630k"
+2021-Q4,2021-12-26,Overlap (Subs + Subscribers),5867,2138,8005,784,8789,6783,1607,,,795,7578,9.6,10-K (2023-02-28),"Unique subscribers recast from 6,840k to 6,783k in Q2 2022 10-Q"
+2022-Q1,2022-03-27,Subscribers Era,,,9579,770,10349,8230,1835,,,780,9010,9.13,10-K (2023-02-28),"Acquired The Athletic (Feb 1, 2022, +1,029k subscribers); recast from 8,328k in Q2 2022 10-Q"
+2022-Q2,2022-06-26,Subscribers Era,,,9810,750,10560,8410,1980,4210,2230,760,9170,8.83,10-Q (2023-08-08),Counts rounded to nearest 10k starting Q2 2022; Athletic added to Bundle Jun 2022
+2022-Q3,2022-09-25,Subscribers Era,,,10020,730,10750,8590,2130,4130,2330,740,9330,8.87,10-Q (2023-11-08),Digital-only breakdown backfilled in 2023 10-Q
+2022-Q4,2022-12-31,Subscribers Era,,,10260,720,10980,8830,2500,3920,2410,730,9550,8.93,10-K (2024-02-20),Fiscal calendar shifted to Dec 31 year-end; components may not sum due to 10k rounding
+2023-Q1,2023-03-31,Subscribers Era,,,10380,700,11080,9020,3020,3580,2420,710,9730,9.04,10-Q (2024-05-08),Final quarter reporting legacy subscription counts (11.08M)
+2023-Q2,2023-06-30,Subscribers Era,,,,,,9190,3300,3320,2580,690,9880,9.15,10-Q (2024-08-07),Began reporting Bundle/News-only/Other single-product subscriber mix
+2023-Q3,2023-09-30,Subscribers Era,,,,,,9410,3790,3020,2600,670,10080,9.28,10-Q (2024-11-04),Surpassed 10M total paid subscribers
+2023-Q4,2023-12-31,Subscribers Era,,,,,,9700,4220,2740,2740,660,10360,9.24,10-K (2025-02-27),Quarterly ARPU $9.24 (from Q1 2024 10-Q); full-year 2023 ARPU $9.18
+2024-Q1,2024-03-31,Subscribers Era,,,,,,9910,4550,2500,2860,640,10550,9.21,10-Q (2025-05-07),Bundle & multiproduct grew to 46% of digital-only base
+2024-Q2,2024-06-30,Subscribers Era,,,,,,10210,4830,2290,3100,630,10840,9.34,10-Q (2025-08-06),Surpassed 10M digital-only subscribers
+2024-Q3,2024-09-30,Subscribers Era,,,,,,10470,5120,2110,3240,620,11090,9.45,10-Q (2025-11-05),Surpassed 11M total subscribers
+2024-Q4,2024-12-31,Subscribers Era,,,,,,10820,5440,1930,3450,610,11430,9.65,10-Q (2025-11-05),Bundle & multiproduct crossed 50% of digital-only subscribers
+2025-Q1,2025-03-31,Subscribers Era,,,,,,11060,5760,1790,3500,600,11660,9.54,10-Q (2026-05-06),Surpassed 11M digital-only subscribers
+2025-Q2,2025-06-30,Subscribers Era,,,,,,11300,6020,1690,3590,580,11880,9.64,10-Q (2026-08-05),Bundle & multiproduct crossed 6M subscribers
+2025-Q3,2025-09-30,Subscribers Era,,,,,,11760,6270,1560,3920,570,12330,9.79,10-Q (2026-11-04),Surpassed 12M total subscribers
+2025-Q4,2025-12-31,Subscribers Era,,,,,,12210,6480,1470,4270,570,12780,9.72,10-Q (2026-11-04),Quarterly ARPU $9.72 (from 2026 10-Qs); full-year 2025 ARPU $9.68
+2026-Q1,2026-03-31,Subscribers Era,,,,,,12520,,,,560,13080,9.77,10-Q (2026-11-04),Surpassed 13M total subscribers; NYT simplified 10-Q table to Digital-only / Print / Total
+2026-Q2,2026-06-30,Subscribers Era,,,,,,12800,,,,550,13350,9.94,10-Q (2026-11-04),+280k net digital-only subscribers QoQ
+2026-Q3,2026-09-30,Subscribers Era,,,,,,13220,,,,540,13760,9.93,10-Q (2026-11-04),Latest reported quarter (+420k net digital-only QoQ; 13.76M total vs 15M target)

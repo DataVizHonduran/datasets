@@ -1,0 +1,32 @@
+calendar_quarter,period_end,fiscal_quarter,digital_only_subscribers_k,yoy_change_pct,source_filing,notes
+2019-Q1,2019-03-31,Q2 FY19,65,55.5,10-Q (2019-05-10),Pre-BH Media acquisition
+2019-Q2,2019-06-30,Q3 FY19,79,72.0,10-Q (2019-08-09),Pre-BH Media acquisition
+2019-Q3,2019-09-29,Q4 FY19,91,79.1,10-K (2019-12-13),FY19 year-end (pre-BH Media)
+2019-Q4,2019-12-29,Q1 FY20,105,84.8,10-Q (2020-02-07),Crossed 100k digital-only subscribers
+2020-Q1,2020-03-29,Q2 FY20,200,,10-Q (2020-06-22),"Closed BH Media (Berkshire Hathaway) acquisition Mar 16, 2020 (+~92k acquired digital subs)"
+2020-Q2,2020-06-28,Q3 FY20,222,,10-Q (2020-08-07),"Reported as 'nearly 222,000'"
+2020-Q3,2020-09-27,Q4 FY20,244,63.1,10-K (2020-12-11),FY20 year-end (includes 92k acquired from BH Media); FY20 digital-only rev $19.4M
+2020-Q4,2020-12-27,Q1 FY21,286,69.2,10-Q (2021-02-05),Strong organic ramp across combined 77-market portfolio
+2021-Q1,2021-03-28,Q2 FY21,309,57.6,10-Q (2021-05-07),Crossed 300k digital-only subscribers
+2021-Q2,2021-06-27,Q3 FY21,337,50.5,10-Q (2021-08-06),Quarterly 10-Q
+2021-Q3,2021-09-26,Q4 FY21,402,65.0,10-K (2021-12-10),Crossed 400k; FY21 digital-only rev $28.2M
+2021-Q4,2021-12-26,Q1 FY22,450,57.0,10-Q (2022-02-04),Quarterly 10-Q
+2022-Q1,2022-03-27,Q2 FY22,492,59.2,10-Q (2022-05-06),Quarterly 10-Q
+2022-Q2,2022-06-26,Q3 FY22,501,48.6,10-Q (2022-08-04),Crossed 500k digital-only subscribers
+2022-Q3,2022-09-25,Q4 FY22,532,32.0,10-K (2023-02-27),FY22 year-end; FY22 digital-only rev $40.1M
+2022-Q4,2022-12-25,Q1 FY23,564,25.3,10-Q (2023-03-02),Quarterly 10-Q
+2023-Q1,2023-03-26,Q2 FY23,596,21.0,10-Q (2023-05-04),Quarterly 10-Q
+2023-Q2,2023-06-25,Q3 FY23,606,21.0,10-Q (2023-08-04),Crossed 600k digital-only subscribers
+2023-Q3,2023-09-24,Q4 FY23,721,35.6,10-K (2023-12-08),Crossed 700k; FY23 digital-only rev $60.7M
+2023-Q4,2023-12-24,Q1 FY24,735,30.4,10-Q (2024-02-02),Quarterly 10-Q
+2024-Q1,2024-03-24,Q2 FY24,745,25.0,10-Q (2024-05-03),Quarterly 10-Q
+2024-Q2,2024-06-23,Q3 FY24,748,23.0,10-Q (2024-08-02),Quarterly 10-Q
+2024-Q3,2024-09-29,Q4 FY24,771,7.1,10-K (2024-12-13),FY24 year-end; FY24 digital-only rev $84.3M
+2024-Q4,2024-12-29,Q1 FY25,774,5.0,10-Q (2025-02-07),All-time peak digital-only subscribers (774k)
+2025-Q1,2025-03-30,Q2 FY25,728,-2.3,10-Q (2025-05-09),Feb 2025 cyber incident disrupted acquisition & billing
+2025-Q2,2025-06-29,Q3 FY25,670,-10.4,10-Q (2025-08-08),Continued churn from cyber incident + inflationary surcharges
+2025-Q3,2025-09-28,Q4 FY25,633,-17.9,10-K (2025-11-26),FY25 year-end; FY25 digital-only rev still grew to $94.2M on higher pricing
+2025-Q4,2025-12-28,Q1 FY26,609,-21.3,10-Q (2026-02-11),Quarterly 10-Q; digital-only rev $22.7M (+5.3% YoY)
+2026-Q1,2026-03-29,Q2 FY26,591,-18.8,10-Q (2026-05-08),Quarterly 10-Q
+2026-Q2,2026-06-28,Q3 FY26,584,-12.8,10-Q (2026-08-07),Trough post-cyber incident & surcharges
+2026-Q3,2026-09-27,Q4 FY26,594,-6.2,10-K (2026-12-11),Latest quarter (FY26 year-end): sequential rebound (+10k QoQ); FY26 digital-only rev $90.1M

@@ -1,0 +1,30 @@
+calendar_quarter,period_end,entity_era,domestic_usa_today_media_digital_only_k,newsquest_uk_digital_only_k,total_digital_only_k,domestic_arpu_usd,newsquest_arpu_usd,total_arpu_usd,source_filing,notes
+2018-Q4,2018-12-31,Legacy Gannett (Pre-Merger),,,504,,,,GCI Legacy 10-K (2019-02-27),Pre-merger Legacy Gannett standalone (+46% YoY); before Nov 2019 New Media merger
+2019-Q4,2019-12-31,Combined Gannett / TDAY,,,812,,,,10-K (2020-03-02) & 8-K (2020-02-27),"First post-merger quarter (New Media + Legacy Gannett closed Nov 19, 2019); +25.3% pro forma YoY"
+2020-Q1,2020-03-31,Combined Gannett / TDAY,,,863,,,,8-K (2020-05-07),Paid digital-only subscriber volumes (+29.0% pro forma YoY)
+2020-Q2,2020-06-30,Combined Gannett / TDAY,,,927,,,,8-K (2020-08-06),Paid digital-only subscribers (+31.3% pro forma YoY)
+2020-Q3,2020-09-30,Combined Gannett / TDAY,,,1029,,,,8-K (2020-11-03),Crossed 1M paid digital-only subscribers (+31.1% pro forma YoY)
+2020-Q4,2020-12-31,Combined Gannett / TDAY,,,1100,,,,10-K (2021-02-26),Reported as 'approximately 1.1 million' (+29% YoY)
+2021-Q1,2021-03-31,Combined Gannett / TDAY,,,1200,,,,10-Q (2021-05-07),Reported as 'approximately 1.2 million' (+37% YoY)
+2021-Q2,2021-06-30,Combined Gannett / TDAY,,,1400,,,,10-Q (2021-08-06),Reported as 'approximately 1.4 million' (+41% YoY); USA TODAY paywall launched
+2021-Q3,2021-09-30,Combined Gannett / TDAY,,,1543,,,,10-Q (2021-11-05),Reported as 'approximately 1.543 million' (+46% YoY)
+2021-Q4,2021-12-31,Combined Gannett / TDAY,1581,52,1633,6.02,9.23,6.13,10-K (2024-02-22),Exact segment split & full-year ARPU backfilled in 2023 10-K
+2022-Q1,2022-03-31,Combined Gannett / TDAY,,,1750,,,,10-Q (2022-05-05),Reported as 'approximately 1.75 million' (+44% YoY)
+2022-Q2,2022-06-30,Combined Gannett / TDAY,,,1866,,,5.98,10-Q (2023-08-03),Exact count & Q2 ARPU backfilled in Q2 2023 10-Q
+2022-Q3,2022-09-30,Combined Gannett / TDAY,,,1982,,,5.98,10-Q (2023-11-02),Exact count & Q3 ARPU backfilled in Q3 2023 10-Q
+2022-Q4,2022-12-31,Combined Gannett / TDAY,1970,59,2029,5.99,7.44,6.04,10-K (2024-02-22),Crossed 2M paid digital-only subs (outnumbered print); full-year 2022 ARPU shown
+2023-Q1,2023-03-31,Combined Gannett / TDAY,1962,61,2023,5.88,6.41,5.9,10-Q (2024-05-02),Segment split & quarterly ARPU backfilled in Q1 2024 10-Q
+2023-Q2,2023-06-30,Combined Gannett / TDAY,1886,66,1952,6.34,6.61,6.35,10-Q (2024-08-01),Began pivoting from low-price promos toward higher ARPU
+2023-Q3,2023-09-30,Combined Gannett / TDAY,1889,75,1964,6.83,6.46,6.82,10-Q (2024-10-31),Segment split & quarterly ARPU from Q3 2024 10-Q comparative
+2023-Q4,2023-12-31,Combined Gannett / TDAY,1912,83,1995,6.46,6.14,6.45,10-K (2025-02-20),Full-year 2023 ARPU shown ($6.45 total)
+2024-Q1,2024-03-31,Combined Gannett / TDAY,1927,90,2017,7.28,6.03,7.22,10-Q (2024-05-02),Returned above 2.0M total paid digital-only subscriptions
+2024-Q2,2024-06-30,Combined Gannett / TDAY,1938,96,2034,7.7,5.94,7.62,10-Q (2024-08-01),Quarterly 10-Q
+2024-Q3,2024-09-30,Combined Gannett / TDAY,1953,103,2056,8.24,6.49,8.16,10-Q (2024-10-31),Newsquest UK crossed 100k paid digital-only subscriptions
+2024-Q4,2024-12-31,Combined Gannett / TDAY,1953,110,2063,7.83,6.17,7.75,10-K (2025-02-20),"All-time peak paid digital-only subs (2,063k); full-year 2024 ARPU shown"
+2025-Q1,2025-03-31,Combined Gannett / TDAY,1810,121,1931,7.31,5.76,7.22,10-Q (2025-05-01),Began shedding low-yield/promotional subs & divested titles
+2025-Q2,2025-06-30,Combined Gannett / TDAY,1597,126,1723,7.92,6.01,7.79,10-Q (2025-07-31),Domestic ARPU climbed to $7.92 while volume stepped down
+2025-Q3,2025-09-30,Combined Gannett / TDAY,1452,139,1591,9.03,6.08,8.8,10-Q (2025-10-30),Domestic ARPU crossed $9/mo as low-ARPU cohort rolled off
+2025-Q4,2025-12-31,USA TODAY Co. (Rebranded),1367,145,1512,8.34,5.9,8.17,10-K (2026-02-26),Rebranded from Gannett to USA TODAY Co. (TDAY); full-year 2025 ARPU shown
+2026-Q1,2026-03-31,USA TODAY Co. (Rebranded),1311,150,1461,10.8,5.78,10.3,10-Q (2026-04-30),Total ARPU crossed $10/mo (+43% YoY); Newsquest reached 150k
+2026-Q2,2026-06-30,USA TODAY Co. (Rebranded),1287,155,1442,11.03,5.7,10.47,10-Q (2026-08-06),Domestic ARPU crossed $11/mo (+39% YoY)
+2026-Q3,2026-09-30,USA TODAY Co. (Rebranded),1236,160,1396,11.45,5.76,10.82,10-Q (2026-11-05),Latest quarter: ARPU hit $10.82 (+23% YoY) driving +5% digital sub revenue growth despite -12% sub count
